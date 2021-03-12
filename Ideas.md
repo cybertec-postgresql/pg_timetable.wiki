@@ -3,3 +3,4 @@
 * Implement runtime input parameters, e.g. results of a function or an arbitrary query.
 * Add pipeline machinery, e.g. output of the previous task is the input for the next one.
 * Add concept of `tasks secrets` to store passwords, connection credentials, etc.
+* Add `tasks_tidy` function to clear unused tasks.
